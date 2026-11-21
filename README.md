@@ -1,5 +1,7 @@
 # wasm
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/wasm&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/wasm&ref=main&action=edit)
+
 > **Memory64 support:** this repo is a sandboxed wazero wrapper and currently
 > supports 32-bit-indexed guest memory only. A module declaring imported or
 > defined Memory64 returns `ErrMemory64Unsupported`. Hanzo's separate
