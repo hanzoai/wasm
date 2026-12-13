@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/wasm"
+	"hanzo.ai/wasm"
 )
 
 // add.wasm: (func (export "add") (param i32 i32) (result i32) i32.add), plus one
