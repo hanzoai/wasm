@@ -9,7 +9,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/hanzoai/wasm"
+	"hanzo.ai/wasm"
 )
 
 // mem is a Store in a map — the point of the interface is that a guest cannot

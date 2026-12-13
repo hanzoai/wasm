@@ -1,4 +1,4 @@
-module github.com/hanzoai/wasm
+module hanzo.ai/wasm
 
 go 1.27.1
 
