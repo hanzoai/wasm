@@ -1,4 +1,4 @@
-// Copyright © 2026 Hanzo AI. MIT License.
+// Copyright © 2026 Hanzo AI. Apache License 2.0.
 
 // Package compile answers two questions about source: is it correct, and can it
 // be built. Both are answered by code we control, deterministically, with no
