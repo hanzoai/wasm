@@ -1,4 +1,4 @@
-// Copyright © 2026 Hanzo AI. Apache License 2.0.
+// Copyright © 2026 Hanzo AI. MIT OR Apache-2.0.
 
 // Package wasm runs WebAssembly in the calling process.
 //
